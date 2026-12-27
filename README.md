@@ -72,7 +72,7 @@ fun_fact: "I animate websites for fun and debug them out of necessity."
 
 <div align="center">
 
-[![chaos454's GitHub stats](https://gitshine.com/card/chaos454?v=202612270602)](https://gitshine.com/stats/chaos454)
+[![chaos454's GitHub stats](https://gitshine.com/card/chaos454?v=202612271339)](https://gitshine.com/stats/chaos454)
 
 </div>
 
